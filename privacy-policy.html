@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>Privacy Policy – Finanza Personale</title>
+<style>
+body{font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#202124}
+h1,h2{line-height:1.25}h1{font-size:2rem}h2{margin-top:2rem}a{overflow-wrap:anywhere}
+small{color:#555}.lang{border-top:1px solid #ddd;margin-top:3rem;padding-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Informativa sulla privacy – Finanza Personale</h1>
+<p><strong>Ultimo aggiornamento: 1 dicembre 2026</strong></p>
+<h2>1. Titolare del trattamento e contatti</h2>
+<p>Il titolare del trattamento è <strong>Mirco Gitto</strong>, persona fisica, con recapito in <strong>Sassuolo (MO), Italia</strong>. Per richieste relative alla protezione dei dati personali: <a href="mailto:Mircogitto00@icloud.com">Mircogitto00@icloud.com</a>.</p>
+<p>Non è indicato un recapito di un Responsabile della protezione dei dati (DPO). L'eventuale obbligo di nomina è valutato in base alle attività effettivamente svolte.</p>
+<h2>2. Ambito e uso dell'applicazione</h2>
+<p>Finanza Personale è un progetto personale utilizzato dal titolare per organizzare entrate, uscite, movimenti, categorie, budget, statistiche e abbonamenti. Non è offerto come servizio bancario o di pagamento, non dispone bonifici e non fornisce consulenza finanziaria. L'informativa riguarda i dati trattati attraverso le versioni e le funzioni effettivamente utilizzate dal titolare; non descrive un servizio pubblico aperto a una pluralità di clienti.</p>
+<h2>3. Tipi di dati</h2>
+<p>A seconda delle funzioni utilizzate, possono essere trattati: dati dei movimenti finanziari (importi, date, descrizioni, esercenti, categorie e note), budget, abbonamenti e saldi inseriti dall'utente; dati tecnici necessari ad autenticazione, sessioni, token, sicurezza e funzionamento; informazioni inviate volontariamente tramite Comandi Rapidi/Wallet; e, se il collegamento è attivato, dati del conto e transazioni bancarie ricevuti tramite Enable Banking nei limiti del consenso prestato.</p>
+<p>L'applicazione non richiede né deve ricevere password bancarie, PIN o codici OTP. L'autenticazione bancaria avviene nel flusso della banca e del provider.</p>
+<h2>4. Finalità e base giuridica</h2>
+<p>I dati sono trattati per gestire e consultare le proprie finanze, registrare e classificare movimenti, visualizzare statistiche e budget, autenticare l'accesso, proteggere il sistema, effettuare importazioni autorizzate tramite Open Banking e svolgere manutenzione e backup. La base giuridica viene individuata in relazione alla specifica attività e al contesto di utilizzo personale, secondo l'art. 6 GDPR ove applicabile. Quando il trattamento si basa sul consenso, questo può essere revocato senza pregiudicare la liceità del trattamento precedente.</p>
+<h2>5. Archiviazione e soggetti coinvolti</h2>
+<ul>
+<li><strong>App nativa:</strong> i dati possono essere conservati nel database locale del dispositivo.</li>
+<li><strong>Versione PWA:</strong> i dati sono gestiti tramite API da un backend privato su Raspberry Pi e conservati in un database SQLite sul server; la PWA non è progettata come archivio finanziario autonomo nel browser.</li>
+<li><strong>Accesso remoto:</strong> l'architettura documentata utilizza Tailscale Serve e limita l'accesso alla rete privata Tailscale (tailnet).</li>
+<li><strong>Open Banking:</strong> se attivato, Enable Banking interviene come provider AIS per consentire il recupero dei dati bancari autorizzati. La banca e Enable Banking trattano i dati anche secondo le proprie informative e condizioni.</li>
+<li><strong>Altri servizi:</strong> Apple/Comandi Rapidi e Tailscale possono trattare dati tecnici secondo le funzioni utilizzate e le rispettive informative.</li>
+</ul>
+<p>Non vengono venduti dati personali né utilizzati per pubblicità comportamentale. Non è previsto un trasferimento a terzi per finalità commerciali. I servizi terzi sopra indicati operano secondo i rispettivi ruoli e condizioni; per i dettagli si rinvia alle loro informative.</p>
+<h2>6. Sicurezza</h2>
+<p>Sono adottate misure tecniche e organizzative coerenti con l'uso personale del progetto, tra cui autenticazione, protezione delle credenziali e dei token, limitazione dell'accesso remoto alla rete privata e gestione dei backup. Per i dati di sessione e l'identificativo del conto bancario, la documentazione tecnica del progetto descrive una protezione a riposo mediante AES-256-CBC e HMAC-SHA256, con chiave conservata separatamente dal database.</p>
+<p><strong>Il database SQLite non è cifrato a livello applicativo.</strong> La protezione dei dati dipende anche dalla sicurezza del dispositivo/server, del filesystem, degli account amministrativi e dei backup. Non viene dichiarata una cifratura end-to-end del database.</p>
+<h2>7. Conservazione e cancellazione</h2>
+<p>I dati sono conservati per il tempo necessario alle finalità di gestione personale e fino alla loro cancellazione tramite le funzioni disponibili o gli interventi sul dispositivo/server. Le copie di backup possono permanere fino alla relativa rotazione o cancellazione. I tempi effettivi dipendono dalla configurazione e dalla manutenzione del sistema; non è previsto un termine unico applicabile a tutte le categorie di dati.</p>
+<p>La disconnessione del conto bancario rimuove la connessione locale e, ove previsto e possibile, comporta la revoca della sessione presso il provider. I movimenti già importati possono rimanere nel database fino alla loro cancellazione separata.</p>
+<h2>8. Diritti dell'interessato</h2>
+<p>Nei casi previsti dal GDPR, l'interessato può chiedere accesso, rettifica, cancellazione, limitazione, portabilità e può opporsi al trattamento; può inoltre revocare il consenso quando questa è la base giuridica. Le richieste possono essere inviate a <a href="mailto:Mircogitto00@icloud.com">Mircogitto00@icloud.com</a>. È possibile proporre reclamo al Garante per la protezione dei dati personali: <a href="https://www.garanteprivacy.it/">www.garanteprivacy.it</a>.</p>
+<h2>9. Minori</h2>
+<p>L'applicazione è destinata all'uso personale del titolare e non è progettata o offerta specificamente a minori.</p>
+<h2>10. Modifiche</h2>
+<p>Questa informativa può essere aggiornata in caso di modifiche alle funzioni, all'architettura o agli obblighi applicabili. La data dell'ultimo aggiornamento è indicata all'inizio della pagina.</p>
+<h2>11. Riferimenti</h2>
+<p>Regolamento (UE) 2016/679 (GDPR).</p>
+<section class="lang" lang="en">
+<h1>Privacy Notice – Finanza Personale</h1>
+<p><strong>Last updated: 1 December 2026</strong></p>
+<h2>1. Data controller and contact</h2>
+<p>The controller is <strong>Mirco Gitto</strong>, an individual based in <strong>Sassuolo (MO), Italy</strong>. Privacy contact: <a href="mailto:Mircogitto00@icloud.com">Mircogitto00@icloud.com</a>.</p>
+<p>No Data Protection Officer (DPO) contact is designated in this notice. Whether a DPO appointment is required depends on the processing activities actually carried out.</p>
+<h2>2. Scope and use</h2>
+<p>Finanza Personale is a personal project used by its controller to organise income, expenses, transactions, categories, budgets, statistics and subscriptions. It is not a bank or payment service, does not initiate transfers and does not provide financial advice. This notice describes the versions and features actually used by the controller; it does not represent a public service offered to multiple customers.</p>
+<h2>3. Categories of data</h2>
+<p>Depending on the features used, data may include financial transaction details (amounts, dates, descriptions, merchants, categories and notes), budgets, subscriptions and balances entered by the user; technical data required for authentication, sessions, tokens, security and operation; information voluntarily sent through Shortcuts/Wallet; and, if enabled, bank account and transaction data received through Enable Banking within the scope of the consent granted.</p>
+<p>The app does not request or need bank passwords, PINs or one-time passcodes. Bank authentication takes place in the bank/provider flow.</p>
+<h2>4. Purposes and legal basis</h2>
+<p>Data is processed to manage and review personal finances, record and categorise transactions, display statistics and budgets, authenticate access, secure the system, retrieve authorised data through Open Banking, and maintain and back up the system. The applicable legal basis is determined for each activity and personal-use context under Article 6 GDPR where applicable. Consent may be withdrawn where processing is based on consent, without affecting prior lawful processing.</p>
+<h2>5. Storage and providers</h2>
+<ul>
+<li><strong>Native app:</strong> data may be stored in the device's local database.</li>
+<li><strong>PWA:</strong> data is managed through APIs by a private Raspberry Pi backend and stored in an SQLite database on the server; the PWA is not designed as an independent financial data store in the browser.</li>
+<li><strong>Remote access:</strong> the documented architecture uses Tailscale Serve and restricts access to the private Tailscale network (tailnet).</li>
+<li><strong>Open Banking:</strong> if enabled, Enable Banking acts as an AIS provider to retrieve authorised bank data. The bank and Enable Banking also process data under their own notices and terms.</li>
+<li><strong>Other services:</strong> Apple/Shortcuts and Tailscale may process technical data according to the features used and their respective notices.</li>
+</ul>
+<p>Personal data is not sold or used for behavioural advertising. No disclosure to third parties for commercial marketing is intended. Third-party providers operate under their respective roles and terms; please refer to their privacy notices for further details.</p>
+<h2>6. Security</h2>
+<p>Technical and organisational measures appropriate to the personal project include authentication, protection of credentials and tokens, restricting remote access to the private network, and backup management. The project's technical documentation describes data-at-rest protection for bank session data and the account identifier using AES-256-CBC and HMAC-SHA256, with the key stored separately from the database.</p>
+<p><strong>The SQLite database is not encrypted at application level.</strong> Data protection also depends on the security of the device/server, filesystem, administrator accounts and backups. No end-to-end encryption of the database is claimed.</p>
+<h2>7. Retention and deletion</h2>
+<p>Data is retained as long as needed for personal financial management and until deleted using available features or through maintenance of the device/server. Backup copies may remain until rotated or deleted. Actual periods depend on system configuration and maintenance; no single period applies to every data category.</p>
+<p>Disconnecting the bank account removes the local connection and, where provided and possible, revokes the provider session. Previously imported transactions may remain in the database until separately deleted.</p>
+<h2>8. Data subject rights</h2>
+<p>Where provided by the GDPR, individuals may request access, rectification, erasure, restriction and portability, object to processing, and withdraw consent where applicable. Requests may be sent to <a href="mailto:Mircogitto00@icloud.com">Mircogitto00@icloud.com</a>. A complaint may be lodged with the Italian Data Protection Authority: <a href="https://www.garanteprivacy.it/">www.garanteprivacy.it</a>.</p>
+<h2>9. Children</h2>
+<p>The application is intended for the controller's personal use and is not specifically designed or offered to children.</p>
+<h2>10. Changes</h2>
+<p>This notice may be updated when features, architecture or applicable obligations change. The last-updated date appears at the top of this page.</p>
+<h2>11. Reference</h2>
+<p>Regulation (EU) 2016/679 (GDPR).</p>
+</section>
+</main>
+</body>
+</html>
